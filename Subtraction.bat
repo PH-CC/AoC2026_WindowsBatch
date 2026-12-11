@@ -8,7 +8,7 @@ rem Both numbers need to be non-negative
 set "num1=%~1"
 set "num2=%~2"
 
-call CompareNumberSize.bat "!num1!" "!num2!" compareResult
+call CompareNumberSize.bat "!num1!" "!num2!" compareResult "-1"
 
 call SplitNumber.bat "8" "!num1!" num1
 call SplitNumber.bat "8" "!num2!" num2

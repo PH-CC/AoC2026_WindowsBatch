@@ -26,11 +26,6 @@ if "!arithmetic!"=="+" (
             set "resultSign=+"
         ) else (
             call Subtraction.bat "!num1!" "!num2!" result resultSign
-            if "!resultSign!"=="+" (
-                set "resultSign=-"
-            ) else (
-                set "resultSign=+"
-            )
         )
     ) else (
         if "!num2Sign!"=="+" (
